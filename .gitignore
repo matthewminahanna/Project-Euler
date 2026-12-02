@@ -1,0 +1,15 @@
+# Compiled programs
+build/
+*.o
+*.out
+*.dSYM/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS and editors
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,5 @@
+* text=auto
+
+# Claude's setup. Left out of GitHub's language stats, so those only count problems/.
+templates/** linguist-vendored
+tools/** linguist-vendored
